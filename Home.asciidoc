@@ -4,15 +4,15 @@ To know more about expertrec, https://expertrec.com[click here]
 
 Here are some articles detailing about site search and product recommendation engines.
 
-. . https://blog.expertrec.com/magento-search-not-working/[Magento search not working! how to fix]
-. . https://blog.expertrec.com/speed-up-magento/[How to speed up magento]
-. . https://blog.expertrec.com/magento-url-redirect/[How to set up magento URL redirects]
-. . https://blog.expertrec.com/merge-javascript-files-magento/[How to merge javascript files in magento]
-. . https://blog.expertrec.com/free-magento-search-extension/[Free magento search engine]
-. . https://blog.expertrec.com/magento-search-settings/[How to configure magento search settings]
-. . https://blog.expertrec.com/content-based-filtering-recommendation/[Content based filtering recommendation engines]
-. . https://blog.expertrec.com/add-synonyms-magento/[How to add syonyms in magento]
-. . https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/[How do product recommendation engines work]
+. https://blog.expertrec.com/magento-search-not-working/[Magento search not working! how to fix]
+. https://blog.expertrec.com/speed-up-magento/[How to speed up magento]
+. https://blog.expertrec.com/magento-url-redirect/[How to set up magento URL redirects]
+. https://blog.expertrec.com/merge-javascript-files-magento/[How to merge javascript files in magento]
+. https://blog.expertrec.com/free-magento-search-extension/[Free magento search engine]
+. https://blog.expertrec.com/magento-search-settings/[How to configure magento search settings]
+. https://blog.expertrec.com/content-based-filtering-recommendation/[Content based filtering recommendation engines]
+. https://blog.expertrec.com/add-synonyms-magento/[How to add syonyms in magento]
+. https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/[How do product recommendation engines work]
 . https://blog.expertrec.com/improve-magento-search/[How to improve magento search]
 
 
