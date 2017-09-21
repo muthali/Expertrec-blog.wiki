@@ -14,7 +14,8 @@ Here are some articles detailing about site search and product recommendation en
 . https://blog.expertrec.com/add-synonyms-magento/[How to add syonyms in magento]
 . https://blog.expertrec.com/product-recommendation-engines-how-do-they-work/[How do product recommendation engines work]
 . https://blog.expertrec.com/improve-magento-search/[How to improve magento search]
-
+. https://blog.expertrec.com/google-site-search-alternative/[Google site search alternative- Expertrec]
+. https://blog.expertrec.com/algolia-alternative/[Algolia Alternative]
 
 
 
