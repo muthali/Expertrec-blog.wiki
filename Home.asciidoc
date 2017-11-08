@@ -19,6 +19,8 @@ Here are some articles detailing about site search and product recommendation en
 . https://blog.expertrec.com/track-magento-search-queries-using-google-analytics/[How to track magento search queries using Google anlytics]
 . https://blog.expertrec.com/google-site-search-replacement-expertrec/[Google site search replacement - Expertrec]
 . https://blog.expertrec.com/add-google-analytics-magento-store-ecommerce-tracking/[Add google analytics to magento]
+. https://blog.expertrec.com/moving-google-site-search-gss-expertrec-steps/[Moving from Google site search (GSS) to Expertrec -3 easy Steps]
+. https://blog.expertrec.com/add-search-to-website/[How to add search to your website within 5 minutes -(2 easy ways!)]
 
 
 
