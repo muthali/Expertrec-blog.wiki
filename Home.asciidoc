@@ -29,4 +29,5 @@ Here are some articles detailing about site search and product recommendation en
 . https://blog.expertrec.com/google-site-search-login/[Google site search login]
 . https://www.expertrec.com/google-site-search-alternative/[Google site search alternative- expertrec]
 . https://blog.expertrec.com/google-site-search-api/[Google site search api- expertrec]
+. https://blog.expertrec.com/blog/[blog]
 
