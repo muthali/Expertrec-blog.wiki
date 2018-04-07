@@ -35,3 +35,4 @@ Here are some articles detailing about site search and product recommendation en
 . https://blog.expertrec.com/google-site-search-api/[Google Site Search Api]
 . https://blog.expertrec.com/add-search-to-website/[Add Search To Website]
 . https://blog.expertrec.com/google-search-bar-for-website/[Google Search Bar For Website]
+. https://blog.expertrec.com/bing-custom-search/[Bing custom search]
