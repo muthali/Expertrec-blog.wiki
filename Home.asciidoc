@@ -36,6 +36,6 @@ Here are some articles detailing about site search and product recommendation en
 . https://blog.expertrec.com/google-search-bar-for-website/[Google Search Bar For Website]
 . https://blog.expertrec.com/google-site-search-vs-expertrec/[Google Site Search Vs Expertrec]
 . https://blog.expertrec.com/expertrec-custom-search-api/[Expertrec Custom Search Api]
-. https://blog.expertrec.com/bing-custom-search/[Bing Custom Search]
 . https://blog.expertrec.com/wordpress-custom-search/[Wordpress Custom Search]
 . https://blog.expertrec.com/microsoft-azure-recommendations-api-discontinued/[Microsoft Azure Recommendations Api Discontinued]
+. https://blog.expertrec.com/bing-custom-search/[Bing Custom Search]
