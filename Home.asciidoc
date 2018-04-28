@@ -30,7 +30,6 @@
 . https://blog.expertrec.com/wordpress-custom-search/[Wordpress Custom Search]
 . https://blog.expertrec.com/microsoft-azure-recommendations-api-discontinued/[Microsoft Azure Recommendations Api Discontinued]
 . https://blog.expertrec.com/bing-custom-search/[Bing Custom Search]
-. https://blog.expertrec.com/google-site-search-alternative/[Google Site Search Alternative]
 . https://blog.expertrec.com/how-to-improve-wordpress-search/[How To Improve Wordpress Search]
 . https://blog.expertrec.com/add-voice-search-to-wordpress-site/[Add Voice Search To Wordpress Site]
 . https://blog.expertrec.com/must-have-wordpress-plugins/[Must Have Wordpress Plugins]
@@ -40,3 +39,5 @@
 . https://blog.expertrec.com/wordpress-login/[Wordpress Login]
 . https://blog.expertrec.com/wordpress-login-not-working/[Wordpress Login Not Working]
 . https://blog.expertrec.com/site-search-pricing-google-cse-replacement/[Site Search Pricing Google Cse Replacement]
+. https://blog.expertrec.com/google-site-search-alternative/[Google Site Search Alternative]
+. https://blog.expertrec.com/is-wordpress-free-or-is-there-a-catch/[Is Wordpress Free Or Is There A Catch]
