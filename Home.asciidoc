@@ -50,3 +50,6 @@
 . https://blog.expertrec.com/wordpress-recommendation-engine/[Wordpress Recommendation Engine]
 . https://blog.expertrec.com/push-notification-wordpress/[Push Notification Wordpress]
 . https://blog.expertrec.com/two-factor-authentication-wordpress/[Two Factor Authentication Wordpress]
+. https://blog.expertrec.com/wordpress-google-authenticator/[Wordpress Google Authenticator]
+. https://blog.expertrec.com/wordpress-image-optimizer-free/[Wordpress Image Optimizer Free]
+. https://blog.expertrec.com/wordpress-google-search-console/[Wordpress Google Search Console]
