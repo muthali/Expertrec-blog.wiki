@@ -27,3 +27,4 @@
 . https://www.expertrec.com/site-search-engine/[Site Search Engine]
 . https://www.expertrec.com/wordpress-search-plugin/[Wordpress Search Plugin]
 . https://www.expertrec.com/algolia-alternative/[Algolia Alternative]
+. https://www.expertrec.com/google-site-search-alternative/[Google Site Search Alternative]
